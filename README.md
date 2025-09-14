@@ -6,7 +6,7 @@ A modern full-stack application built with Next.js frontend and Python FastAPI b
 
 ### Frontend
 
-- **Next.js 14** - React framework with App Router
+- **Next.js 15** - React framework with App Router
 - **Tailwind CSS** - Utility-first CSS framework
 - **TypeScript** - Type-safe JavaScript
 - **Lucide React** - Beautiful icons
